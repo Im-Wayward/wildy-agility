@@ -222,7 +222,7 @@ public class DdTrackerPlugin extends Plugin
 
 	/** Name keywords for magic weapons (staves and the handful that aren't named "staff"). */
 	private static final Set<String> MAGIC_WEAPON_KEYWORDS = new HashSet<>(Arrays.asList(
-		"staff", "wand", "trident", "sceptre"));
+		"staff", "wand", "trident", "sceptre", "ballista"));
 
 	private static final Map<String, String> PRAY_STYLES = new HashMap<>();
 
@@ -2145,7 +2145,7 @@ public class DdTrackerPlugin extends Plugin
 			final String name = def == null ? null : def.getName();
 			if (!isRangedOrMagicWeapon(name))
 			{
-				return "No bow/staff";
+				return "No ranged weapon";
 			}
 		}
 		return null;
