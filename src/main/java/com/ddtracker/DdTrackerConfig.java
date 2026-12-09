@@ -385,7 +385,8 @@ public interface DdTrackerConfig extends Config
 		return "dont bank,do not bank,no bank,not banking,who is banking,anyone banking,"
 			+ "need to bank,needs to bank,gonna bank,going to bank,about to bank,"
 			+ "went to bank,brb bank,after bank,before bank,"
-			+ "no mass bank, when is bank, when is mass bank, when mass bank";
+			+ "no mass bank, when is bank, when is mass bank, when mass bank,"
+			+ "whens mass bank, can we mass bank, should we mass bank, can we mass bank";
 	}
 
 	@Range(min = 5, max = 300)
